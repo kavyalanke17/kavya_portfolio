@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kavya Lanke | Portfolio</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <nav>
+        <h2 class="logo">Kavya<span>.</span></h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#python">Python</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+    <div class="hero-text">
+
+        <p class="small">
+            B.TECH · COMPUTER SCIENCE & ENGINEERING · AI & ML
+        </p>
+
+        <h1>
+            Hello, I'm<br>
+            <span>Kavya Lanke.</span>
+        </h1>
+
+        <p class="hero-description">
+            A curious and motivated technology student who enjoys
+            learning, solving problems, and transforming ideas into
+            practical digital experiences. Passionate about
+            programming, software development, and emerging
+            technologies.
+        </p>
+
+        <a href="#projects" class="btn">
+            Explore My Work
+        </a>
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kavyalanke698@gmail.com"
+           target="_blank" rel="noopener" class="btn light">
+            Email Me
+        </a>
+
+        <br><br>
+
+        <a href="{{ url_for('static', filename='Resume.pdf') }}"
+           class="resume" target="_blank">
+            View Resume ↗
+        </a>
+
+    </div>
+
+    <div class="profile">
+
+        <img src="{{ url_for('static', filename='profile.jpeg') }}"
+             alt="Kavya Lanke">
+
+        <p>Learning · Building · Growing</p>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+
+    <div class="about-heading">
+
+        <p class="small">A LITTLE ABOUT ME</p>
+
+        <h2>
+            Driven by curiosity.<br>
+            <span>Focused on growth.</span>
+        </h2>
+
+    </div>
+
+    <div class="about-description">
+
+        <p>
+            I am Kavya Lanke, a dedicated and enthusiastic
+            Bachelor of Technology student pursuing Computer
+            Science and Engineering with a specialisation in
+            Artificial Intelligence and Machine Learning at
+            Parul University.
+        </p>
+
+        <p>
+            I have a strong interest in technology, programming,
+            software development, and the innovative applications
+            of Artificial Intelligence. I enjoy understanding how
+            digital solutions are designed and how technology can
+            be used to solve real-world problems effectively.
+        </p>
+
+        <p>
+            My academic journey is helping me build a foundation
+            in programming languages, computer science concepts,
+            database management, and web development. I am
+            continuously working on improving my logical thinking,
+            analytical abilities, and problem-solving skills.
+        </p>
+
+        <p>
+            I believe that learning is a continuous process.
+            Through regular practice, academic projects, and
+            exploring new technologies, I aim to convert my
+            theoretical knowledge into practical skills.
+            I am a hardworking and responsible learner who values
+            dedication, consistency, creativity, and adaptability.
+        </p>
+
+        <p>
+            My goal is to grow as a technology professional,
+            gain practical industry knowledge, and contribute
+            to meaningful projects that combine innovation
+            with useful solutions. I look forward to new
+            learning opportunities that help me improve
+            both personally and professionally.
+        </p>
+
+    </div>
+
+    <!-- PERSONAL DETAILS BOXES -->
+    <div class="info">
+
+        <div class="info-box">
+            <span>Degree</span>
+            <h3>Bachelor of Technology</h3>
+            <p>B.Tech</p>
+        </div>
+
+        <div class="info-box">
+            <span>Specialisation</span>
+            <h3>Artificial Intelligence & Machine Learning</h3>
+            <p>Computer Science & Engineering</p>
+        </div>
+
+        <div class="info-box">
+            <span>University</span>
+            <h3>Parul University</h3>
+            <p>Vadodara, Gujarat</p>
+        </div>
+
+        <div class="info-box">
+            <span>Current Status</span>
+            <h3>Undergraduate Student</h3>
+            <p>Second Year</p>
+        </div>
+
+        <div class="info-box">
+            <span>Location</span>
+            <h3>India</h3>
+            <p>Gujarat</p>
+        </div>
+
+        <div class="info-box">
+            <span>CGPA</span>
+            <h3>7.7</h3>
+            <p>Academic Performance</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="soft">
+
+    <p class="small">ACADEMIC BACKGROUND</p>
+
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>B.Tech – CSE (AI & ML)</h3>
+        <p>Parul University · Vadodara, Gujarat</p>
+        <p>Second Year · CGPA 7.7</p>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>NRI Junior College · Vijayawada</p>
+        <p>938 Marks</p>
+    </div>
+
+    <div class="card">
+        <h3>10th Standard</h3>
+        <p>Pragathi Niketan School · Vijayawada</p>
+        <p>460 Marks</p>
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <p class="small">WHAT I WORK WITH</p>
+
+    <h2>Technical Skills</h2>
+
+    <div class="skill-grid">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python · Java · C · C++</p>
+        </div>
+
+        <div class="card">
+            <h3>Web & Database</h3>
+            <p>HTML · CSS · MySQL</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>VS Code · MS Word · MS Excel</p>
+        </div>
+
+        <div class="card">
+            <h3>Core Strengths</h3>
+            <p>Problem Solving · Adaptability · Attention to Detail</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <p class="small">LEARNING BY BUILDING</p>
+
+    <h2>Projects & Practice</h2>
+
+    <div class="card">
+        <h3>01. Personal Portfolio Website</h3>
+        <p>
+            A responsive personal website designed to present
+            my profile, educational background, technical skills,
+            projects, and professional contact links.
+        </p>
+        <span>HTML · CSS · Python · Flask</span>
+    </div>
+
+    <div class="card">
+        <h3>02. Programming & Problem Solving</h3>
+        <p>
+            Strengthening programming fundamentals and logical
+            thinking through regular practice in Python, Java,
+            C, and C++.
+        </p>
+        <span>Python · Java · C/C++</span>
+    </div>
+
+    <div class="card">
+        <h3>03. Database & SQL Learning</h3>
+        <p>
+            Learning relational database concepts, organising
+            information, and writing SQL queries to work
+            with structured data.
+        </p>
+        <span>MySQL · SQL</span>
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="soft">
+
+    <p class="small">LEARNING MILESTONES</p>
+
+    <h2>Certifications</h2>
+
+    <div class="card">
+        <h3>Red Hat Academy</h3>
+        <p>Certificate 124</p>
+
+        <a href="{{ url_for('static', filename='redhat124.jpeg') }}"
+           target="_blank" rel="noopener" class="resume">
+            View Certificate ↗
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Red Hat Academy</h3>
+        <p>Certificate 134</p>
+
+        <a href="{{ url_for('static', filename='redhat134.jpeg') }}"
+           target="_blank" rel="noopener" class="resume">
+            View Certificate ↗
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Prompt Engineering</h3>
+        <p>Prompt Engineering for Generative AI</p>
+
+        <a href="{{ url_for('static', filename='ai.jpeg') }}"
+           target="_blank" rel="noopener" class="resume">
+            View Certificate ↗
+        </a>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <p class="small">LET'S CONNECT</p>
+
+    <h2>
+        Have an opportunity<br>
+        or an idea?
+    </h2>
+
+    <p>
+        I would be happy to connect, learn, and explore
+        opportunities to grow. Feel free to reach out
+        through the contact details below.
+    </p>
+
+    <div class="card">
+
+        <h3>Contact Me</h3>
+
+        <form action="/contact" method="POST">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        {% if contact_result %}
+            <p class="result">{{ contact_result }}</p>
+        {% endif %}
+
+    </div>
+
+    <div class="social">
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kavyalanke698@gmail.com"
+           target="_blank" rel="noopener">
+            Email ↗
+        </a>
+
+        <a href="https://www.linkedin.com/in/kavya-lanke-942012383/"
+           target="_blank" rel="noopener">
+            LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/kavyalanke17"
+           target="_blank" rel="noopener">
+            GitHub ↗
+        </a>
+
+    </div>
+
+    <a href="{{ url_for('static', filename='Resume.pdf') }}"
+       target="_blank" class="resume">
+        View Resume ↗
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Kavya Lanke</h3>
+    <p>B.Tech · Computer Science & Engineering · AI & ML</p>
+    <p>© 2026 Kavya Lanke · Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
